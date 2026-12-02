@@ -1,0 +1,25 @@
+# Compiled binaries
+weebstream
+weebstream.exe
+*.exe
+
+# Local configuration
+config.toml
+config.*.toml
+
+# Runtime database & caches
+data/
+*.db
+*.db-shm
+*.db-wal
+.weebstream-cache/
+
+# Local media
+Media/
+test-media/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>WeebStream</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/watch.css">
+  <link rel="stylesheet" href="css/premium.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">WEEB<span>STREAM</span></a>
+    <nav>
+      <a href="#/">Home</a>
+      <a href="#/anime">Anime</a>
+      <a href="#/movies">Movies</a>
+      <a href="#/specials">Specials</a>
+    </nav>
+    <div class="actions">
+      <button id="searchBtn" aria-label="Search">⌕</button>
+      <button id="profileBtn" aria-label="Profile">◉</button>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <div id="searchOverlay" class="overlay hidden">
+    <div class="searchbox">
+      <input id="searchInput" placeholder="Search anime..." autofocus>
+      <button id="closeSearch">×</button>
+      <div id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="js/mock-data.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

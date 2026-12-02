@@ -1,0 +1,16 @@
+# WeebStream configuration
+# Copy this file to config.toml and update the paths for your system.
+
+[server]
+# Address and port to listen on (e.g. ":8081" or "127.0.0.1:8081")
+address = ":8081"
+
+[media]
+# Absolute or relative path to your root anime library folder.
+# Windows example: "D:/Anime" or "D:\\Anime"
+# Linux/macOS example: "/mnt/media/Anime"
+root = "./Media/Anime"
+
+[database]
+# Path to the SQLite database file (created automatically on first run)
+path = "./data/anime.db"
